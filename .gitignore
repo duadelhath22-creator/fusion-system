@@ -1,0 +1,10 @@
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ROS 2 build artifact temporary folders (if any are created locally)
+.pytest_cache/
+.eggs/
+*.egg-info/
